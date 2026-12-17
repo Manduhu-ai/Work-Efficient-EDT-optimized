@@ -1,5 +1,7 @@
 # Optimized GPU 2D Euclidean distance map with O(n log n) time
 
+![Speedup over PBA+ on an RTX 3080 Ti Laptop GPU for 7 feature densities and 5 image sizes, up to 5.63 times faster](docs/speedup_vs_pba_plus.png)
+
 This repository contains an optimized CUDA implementation of the exact 2D Euclidean distance transform (EDT). The whole transform takes four kernel launches. A single column kernel performs stack creation, pairwise merging, interval mapping and the final distance evaluation, and the transform needs 10N² bytes of device memory for an N × N image.
 
 The implementation retains the scan, stack and interval algorithm of Manduhu and Jones, *A Work Efficient Parallel Algorithm for Exact Euclidean Distance Transform*, IEEE Transactions on Image Processing 28(11), 5322–5335 (2019), DOI [10.1109/TIP.2019.2916741](https://doi.org/10.1109/TIP.2019.2916741).
@@ -135,6 +137,8 @@ For repeated launches, construct `FusedWorkspace<float>` or `FusedWorkspace<int>
 | `main.cu` | Command-line benchmark and checks |
 | `Init.cuh`, `validation.hpp` | Random and PGM input, raw output and the CPU reference |
 | `Makefile`, `run_wsl.sh` | Build, check and benchmark |
+| `docs/speedup_vs_pba_plus.png` | Chart at the top of this README |
+| `LICENSE`, `CITATION.cff` | Apache License 2.0; citation data for GitHub's "Cite this repository" |
 
 ## Validation before delivery
 
@@ -154,3 +158,7 @@ The source was compiled using CUDA 13.1. A separate CPU simulation of the kernel
   doi     = {10.1109/TIP.2019.2916741}
 }
 ```
+
+## License
+
+Copyright 2026 Manduhu. The code is licensed under the [Apache License 2.0](LICENSE).

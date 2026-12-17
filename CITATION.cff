@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+type: software
+title: "Optimized GPU 2D Euclidean distance map with O(n log n) time"
+abstract: "Exact 2D Euclidean distance transform on CUDA in four kernel launches."
+authors:
+  - given-names: Manduhu
+    family-names: Manduhu
+repository-code: "https://github.com/Manduhu-ai/Optimized-GPU-2D-Euclidean-distance-map-with-O-nlogn--time"
+url: "https://doi.org/10.1109/TIP.2019.2916741"
+license: Apache-2.0
+keywords:
+  - euclidean-distance-transform
+  - distance-transform
+  - cuda
+  - gpu
+  - image-processing
+preferred-citation:
+  type: article
+  title: "A Work Efficient Parallel Algorithm for Exact Euclidean Distance Transform"
+  authors:
+    - given-names: Manduhu
+      family-names: Manduhu
+    - given-names: Mark W.
+      family-names: Jones
+  journal: "IEEE Transactions on Image Processing"
+  volume: 28
+  issue: 11
+  start: 5322
+  end: 5335
+  year: 2019
+  month: 11
+  doi: "10.1109/TIP.2019.2916741"
