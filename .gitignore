@@ -1,0 +1,9 @@
+# Build output
+edt
+*.o
+
+# Benchmark logs written by run_wsl.sh
+edt-results-*.txt
+
+# Raw distance outputs
+*.f32
